@@ -1,12 +1,17 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mei-hui Zhong (钟美荟)</title>
-  <meta name="description" content="Mei-hui Zhong 的个人主页" />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="image/cat.png" type="image/png" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meihui Zhong is a Ph.D. student at UESTC researching conformal inference, uncertainty quantification, trustworthy AI, large language models, and multimodal large language models. Open to research internships.">
+  <meta name="theme-color" content="#e7f5f8">
+  <meta property="og:title" content="Meihui Zhong — Trustworthy AI">
+  <meta property="og:description" content="Conformal inference, uncertainty quantification, trustworthy AI, LLMs, and multimodal large language models. Research, publications, and CV.">
+  <meta property="og:type" content="profile">
+  <title>Meihui Zhong — Trustworthy AI</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-DE56CX8N1Q"></script>
   <script>
@@ -18,83 +23,76 @@
   </script>
 </head>
 <body>
-  <main class="container">
-    <section class="hero">
-      <img src="image/avatar.jpg" alt="Mei-hui Zhong 头像" class="avatar" />
-
-      <div class="intro">
-        <h1>Mei-hui Zhong (钟美荟)</h1>
-        <p class="subtitle">PhD Candidate (2024–2028)</p>
-
-        <div class="bio">
-          <p>
-            <a href="https://www.icdmlab.com/" target="_blank" rel="noopener noreferrer">
-              ICDM Lab
-            </a>
-          </p>
-          <p>School of Software Engineering</p>
-          <p>University of Electronic Science and Technology of China</p>
-          <p class="email-line">
-            Email:
-            <span
-              class="copy-email"
-              data-copy="moc.kooltuo[TA]5221gnohz.hm"
-              data-display="mh.zhong1225[AT]outlook.com"
-              title="Click to copy"
-            >
-              mh.zhong1225[AT]outlook.com
-            </span>
-          </p>
+  <a class="skip-link" href="#research">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="Meihui Zhong home"><img src="assets/favicon.svg" width="32" height="32" alt="">MZ<span class="wordmark-dot">.</span></a>
+      <div class="nav-links"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+      <a class="nav-cv" href="Meihui_Zhong_CV.pdf" download>Download CV</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Ph.D. student · UESTC</p>
+          <h1 id="hero-title">Meihui<br><span>Zhong<svg aria-hidden="true" viewBox="0 0 400 20"><path d="M5 13 Q180 -1 392 10 M20 18 Q220 9 369 15"/></svg></span></h1>
+          <p class="hero-intro">I study <strong>conformal inference</strong>, <strong>uncertainty quantification</strong>, <strong>trustworthy AI</strong>, <strong>large language models (LLMs)</strong>, and <strong>multimodal large language models (MLLMs)</strong>.</p>
+          <p class="hero-affiliation">Ph.D. student in Software Engineering at the University of Electronic Science and Technology of China, advised by Prof. Fan Zhou.</p>
+          <div class="hero-actions"><a class="button button-primary" href="Meihui_Zhong_CV.pdf" download>Download CV</a><a class="button button-outline" href="mailto:mh.zhong1225@outlook.com">Get in touch</a></div>
+          <div class="profile-links"><a href="https://scholar.google.com/citations?user=V4glG5oAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a><span aria-hidden="true">/</span><a href="https://dblp.org/pid/362/2496.html" target="_blank" rel="noopener noreferrer">DBLP</a><span class="location">Chengdu, China</span></div>
         </div>
-
-        <div class="links">
-          <a href="https://github.com/MHZhong1225" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <img src="image/github-icon.png" alt="GitHub" class="custom-icon" />
-            <span>GitHub</span>
-          </a>
-        
-          <a href="#" target="_blank" rel="noopener noreferrer" aria-label="CV">
-            <img src="image/cv-icon.png" alt="CV" class="custom-icon" />
-            <span>CV</span>
-          </a>
+        <div class="hero-art">
+          <div class="opportunity-note"><span class="note-star" aria-hidden="true">✦</span><span>Open to<br><strong>research internships</strong></span></div>
+          <img class="ocean" src="assets/ocean.svg" width="640" height="520" alt="An illustrated sailboat navigating layered blue waves beneath a clear sky.">
         </div>
-    </section>
-
-    <section class="block">
-      <h2>About</h2>
-      <p>
-        I am currently a PhD candidate in Software Engineering at the University of Electronic Science and Technology of China (UESTC), under the supervision of Prof. Fan Zhou. 
-        My research interests include conformal prediction, trustworthy artificial
-        intelligence, uncertainty quantification, and large language models.
-      </p>
-    </section>
-
-    <section class="block">
-      <h2>News</h2>
-      <ul>
-        <li>2026.03 — Personal website launched.</li>
-        <li>2026.02 — Updated project materials.</li>
-        <li>2025.12 — Started organizing research content.</li>
-      </ul>
-    </section>
-
-    <section class="block">
-      <h2>Selected Publications</h2>
-
-      <div class="project">
-        <h3>Project One</h3>
-        <p>A short description of the project goes here.</p>
       </div>
-
-      <div class="project">
-        <h3>Project Two</h3>
-        <p>A short description of the second project goes here.</p>
-      </div>
+      <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C280 98 530 -15 770 29 S1210 77 1440 15 V70 H0Z"/></svg>
     </section>
 
+    <section class="research-section wrap section-space" id="research" aria-labelledby="research-title">
+      <div class="section-heading"><div><p class="eyebrow">What I work on</p><h2 id="research-title">Research highlights</h2></div><p>Reliable prediction across diverse groups,<br>noisy data, and complex systems.</p></div>
+      <article class="research-row">
+        <div class="research-meta"><span class="topic-label">Conformal inference</span><p class="venue-label">NeurIPS 2026</p><span class="author-label">First author</span></div>
+        <div class="research-content"><h3>More reliable predictions,<br>across subgroups.</h3><p class="project-name">Stochastic Grouping Conformal Prediction · SGCP</p><p>A learned stochastic grouping map shares calibration information between samples with similar score behavior. It improves subgroup reliability without relying on predefined sensitive groups.</p><p class="research-result">Finite-sample marginal coverage under exchangeability, with smaller or comparable prediction sets on synthetic and real-world benchmarks.</p><a class="text-link" href="https://arxiv.org/abs/2610.11957" target="_blank" rel="noopener noreferrer">Read the paper</a></div>
+      </article>
+      <article class="research-row">
+        <div class="research-meta"><span class="topic-label">Uncertainty quantification</span><p class="venue-label">IEEE TDSC 2026</p><span class="author-label">First author</span></div>
+        <div class="research-content"><h3>Trustworthy detection<br>with limited information.</h3><p class="project-name">Shattering Weak Facades · TrustWI</p><p>Complementary graph views and uncertainty-aware evidential fusion support encrypted malicious traffic detection when graph structure, node features, or labeled data are incomplete.</p><a class="text-link" href="https://doi.org/10.1109/TDSC.2026.3667905" target="_blank" rel="noopener noreferrer">Read the paper</a></div>
+      </article>
+      <article class="research-row">
+        <div class="research-meta"><span class="topic-label">Robust graph learning</span><p class="venue-label">IEEE TON 2026</p><span class="author-label">First author</span></div>
+        <div class="research-content"><h3>Learning stable signals<br>from noisy traffic.</h3><p class="project-name">Kernel-Enhanced Contrastive Learning · KerCL</p><p>Kernel-based graph convolution captures local and long-range traffic relationships. Dependency-guided reconstruction and contrastive alignment preserve semantic consistency across graph views.</p><a class="text-link" href="https://doi.org/10.1109/TON.2025.3625606" target="_blank" rel="noopener noreferrer">Read the paper</a></div>
+      </article>
+      <article class="research-row">
+        <div class="research-meta"><span class="topic-label">Explainable AI</span><p class="venue-label">ESWA · Online 2026</p><span class="author-label">First author</span></div>
+        <div class="research-content"><h3>Anomaly alerts<br>with explanations.</h3><p class="project-name">Coherence-Aware Log Anomaly Detection · CawLog</p><p>Contextual coherence filtering, structured LLM deliberation, and neural uncertainty produce self-explaining alerts without fine-tuning foundation models.</p><p class="research-result">F1 scores of 0.975, 0.940, and 0.960 on HDFS, BGL, and Thunderbird, respectively, using 1% of labeled data.</p><a class="text-link" href="https://doi.org/10.1016/j.eswa.2026.134223" target="_blank" rel="noopener noreferrer">Read the paper</a></div>
+      </article>
+    </section>
 
+    <section class="publications-section" id="publications" aria-labelledby="publications-title"><div class="wrap section-space">
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="publications-title">Publications</h2></div><a class="text-link" href="https://scholar.google.com/citations?user=V4glG5oAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Full list on Google Scholar</a></div>
+      <div class="publication-toolbar"><div class="filters" aria-label="Filter publications"><button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All selected papers</button><button class="filter" type="button" data-filter="first" aria-pressed="false">First author</button><button class="filter" type="button" data-filter="recent" aria-pressed="false">2026–2027</button></div><p id="publication-count" aria-live="polite">11 papers</p></div>
+      <ol class="publication-list" id="publication-list"><li class="publication" data-first="true" data-year="2026"><div class="pub-year">2026</div><div><a class="pub-title" href="https://arxiv.org/abs/2610.11957" target="_blank" rel="noopener noreferrer">Stochastic Grouping Conformal Prediction for Effective Subgroup Reliability</a><p class="pub-authors"><strong>M. Zhong</strong>, W. Tai, T. Zhong, F. Zhou</p><p class="pub-venue">NeurIPS 2026.</p></div></li>
+<li class="publication" data-first="true" data-year="2027"><div class="pub-year">2027</div><div><a class="pub-title" href="https://doi.org/10.1016/j.eswa.2026.134223" target="_blank" rel="noopener noreferrer">Semantics over statistics: Towards self-explaining log-based anomaly detection with coherence-guided LLM reasoning</a><p class="pub-authors"><strong>M. Zhong</strong>, S. Chen, F. Xu, Y. Wang, F. Zhou</p><p class="pub-venue">Expert Systems with Applications, 333:134223, 2027 (online Sept. 2026).</p></div></li>
+<li class="publication" data-first="true" data-year="2026"><div class="pub-year">2026</div><div><a class="pub-title" href="https://doi.org/10.1109/TDSC.2026.3667905" target="_blank" rel="noopener noreferrer">Shattering Weak Facades: Trustworthy Detection of Encrypted Malicious Traffic via Uncertainty-Aware Fusion</a><p class="pub-authors"><strong>M. Zhong</strong>, C. Cao, W. Tai, F. Zhou</p><p class="pub-venue">IEEE Transactions on Dependable and Secure Computing, 23(3):6815-6827, 2026.</p></div></li>
+<li class="publication" data-first="true" data-year="2026"><div class="pub-year">2026</div><div><a class="pub-title" href="https://doi.org/10.1109/TON.2025.3625606" target="_blank" rel="noopener noreferrer">Noise Resistant Encrypted Malicious Traffic Detection Through Kernel-Enhanced Contrastive View Alignment</a><p class="pub-authors"><strong>M. Zhong</strong>, T. Zhong, Y. Wang, K. Chen, F. Zhou</p><p class="pub-venue">IEEE Transactions on Networking, 34:1511-1523, 2026.</p></div></li>
+<li class="publication" data-first="true" data-year="2024"><div class="pub-year">2024</div><div><a class="pub-title" href="https://doi.org/10.1016/j.cose.2024.103821" target="_blank" rel="noopener noreferrer">A survey on graph neural networks for intrusion detection systems: Methods, trends and challenges</a><p class="pub-authors"><strong>M. Zhong</strong>, M. Lin, C. Zhang, Z. Xu</p><p class="pub-venue">Computers &amp; Security, 141:103821, 2024.</p></div></li>
+<li class="publication" data-first="true" data-year="2023"><div class="pub-year">2023</div><div><a class="pub-title" href="https://doi.org/10.1016/j.cose.2023.103516" target="_blank" rel="noopener noreferrer">Dynamic multi-scale topological representation for enhancing network intrusion detection</a><p class="pub-authors"><strong>M. Zhong</strong>, M. Lin, Z. He</p><p class="pub-venue">Computers &amp; Security, 135:103516, 2023.</p></div></li>
+<li class="publication" data-first="false" data-year="2026"><div class="pub-year">2026</div><div><a class="pub-title" href="https://doi.org/10.1145/3770855.3818184" target="_blank" rel="noopener noreferrer">Explicit Retrieval, Implicit Cognition: Towards Personalized Micro-video Popularity Prediction via Dual Latent Memory</a><p class="pub-authors">Z. Cheng, B. Chen, <strong>M. Zhong</strong>, T. Zhong, B. Xia, F. Zhou</p><p class="pub-venue">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 616-627, 2026.</p></div></li>
+<li class="publication" data-first="false" data-year="2026"><div class="pub-year">2026</div><div><a class="pub-title" href="https://aclanthology.org/2026.findings-acl.604/" target="_blank" rel="noopener noreferrer">LEAF: Towards Lightweight Explainable Hateful Video Detection via Self-Grounding CoT Guided Stage-Wise Distillation</a><p class="pub-authors">J. Lang, R. Hong, <strong>M. Zhong</strong>, K. Li, T. Zhong, Q. Gao, F. Zhou</p><p class="pub-venue">Findings of the Association for Computational Linguistics: ACL 2026, 12420-12438.</p></div></li>
+<li class="publication" data-first="false" data-year="2026"><div class="pub-year">2026</div><div><a class="pub-title" href="https://doi.org/10.1016/j.eswa.2025.129557" target="_blank" rel="noopener noreferrer">When graph anomaly breaks the coherence: A multi-evidence approach with language models</a><p class="pub-authors">X. Cheng, J. Lu, C. Xiao, M. Yang, <strong>M. Zhong</strong>, F. Zhou</p><p class="pub-venue">Expert Systems with Applications, 298:129557, 2026.</p></div></li>
+<li class="publication" data-first="false" data-year="2025"><div class="pub-year">2025</div><div><a class="pub-title" href="https://doi.org/10.1109/GLOBECOM59602.2025.11432697" target="_blank" rel="noopener noreferrer">Enhancing Graph Unlearning with Semantic and Structural Counterfactual Distillation</a><p class="pub-authors">J. Hong, B. Chen, X. He, <strong>M. Zhong</strong>, T. Zhong, F. Zhou</p><p class="pub-venue">IEEE Global Communications Conference (GLOBECOM), 6448-6453, 2025.</p></div></li>
+<li class="publication" data-first="false" data-year="2025"><div class="pub-year">2025</div><div><a class="pub-title" href="https://doi.org/10.1109/ICC52391.2025.11161384" target="_blank" rel="noopener noreferrer">Selective Anomalous Information Filtering for Enhancing Unsupervised Graph Anomaly Detection</a><p class="pub-authors">G. Chen, Y. Ma, <strong>M. Zhong</strong>, W. Tai, B. Chen, T. Zhong, F. Zhou</p><p class="pub-venue">IEEE International Conference on Communications (ICC), 5621-5626, 2025.</p></div></li></ol>
+    </div></section>
+
+    <section class="education-section wrap section-space" id="education" aria-labelledby="education-title">
+      <div class="section-heading"><div><p class="eyebrow">Academic journey</p><h2 id="education-title">Education</h2></div></div>
+      <div class="education-list"><article class="education-row"><p class="education-date">Aug. 2024 — Present</p><div><p class="degree">Ph.D. in Software Engineering <span>In progress</span></p><h3>University of Electronic Science<br class="desktop-br"> and Technology of China</h3><p>School of Information and Software Engineering</p><p>Advisor: Prof. Fan Zhou <span class="education-location">Chengdu, China</span></p></div></article><article class="education-row"><p class="education-date">2021 — 2024</p><div><p class="degree">Master’s in Computer Science and Technology</p><h3>Fujian Normal University</h3><p>College of Computer and Cyber Security</p><p class="education-location">Fuzhou, China</p></div></article></div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><p class="eyebrow">Let’s connect</p><h2 id="contact-title">Open to research<br>internships.</h2><p>I’m interested in opportunities in trustworthy AI, conformal inference, uncertainty quantification, large language models, and multimodal large language models.</p><a class="contact-email" href="mailto:mh.zhong1225@outlook.com">mh.zhong1225@outlook.com</a><div class="contact-details"><a href="tel:+8616679093983">+86 166 7909 3983</a><span>Chengdu, China</span></div></div><div class="contact-aside"><svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="64" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="80" cy="80" r="52" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 7"/><path d="M80 25 L94 80 L80 135 L66 80Z" fill="#f3ca70" stroke="currentColor" stroke-width="2"/><path d="M25 80 L80 66 L135 80 L80 94Z" fill="#bce3e9" stroke="currentColor" stroke-width="2"/><circle cx="80" cy="80" r="5" fill="currentColor"/></svg><a class="button button-outline" href="Meihui_Zhong_CV.pdf" download>Download PDF CV</a></div></div><svg class="footer-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 27 Q180 -5 360 28 T720 28 T1080 28 T1440 28 V80 H0Z" fill="#9dcfd8"/><path d="M0 55 Q180 10 360 48 T720 48 T1080 48 T1440 48 V80 H0Z" fill="#203b52"/></svg></section>
   </main>
-
-  <script src="script.js"></script>
+  <footer class="footer"><div class="wrap footer-inner"><p>Meihui Zhong <span>© 2026</span></p><p>Last updated December 2026</p><a href="#home">Back to top</a></div></footer>
 </body>
 </html>

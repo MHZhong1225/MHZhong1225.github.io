@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" fill="none">
+  <title>A small sailboat on calm, rolling seas</title>
+  <desc>Original line illustration in sea blue and warm yellow, with layered waves, a sailboat, clouds and seabirds.</desc>
+  <defs>
+    <linearGradient id="water" x1="320" y1="257" x2="320" y2="514" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7F2F7"/>
+      <stop offset=".57" stop-color="#94D5DD"/>
+      <stop offset="1" stop-color="#65B9C1"/>
+    </linearGradient>
+    <linearGradient id="crest" x1="97" y1="326" x2="243" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7F2F7"/>
+      <stop offset="1" stop-color="#65B9C1"/>
+    </linearGradient>
+    <linearGradient id="sail" x1="394" y1="161" x2="468" y2="246" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EAF8FA"/>
+    </linearGradient>
+    <clipPath id="frame"><path d="M0 0H640V520H0Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" stroke="#203B52" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Clouds and birds leave the upper left mostly open. -->
+    <path d="M430 78c6-12 17-15 29-10 0-14 9-24 22-24 14 0 24 10 24 23 12-6 25 0 27 11 9-4 19 0 23 8H417c2-5 7-8 13-8Z" fill="#FFF" stroke-width="1.8"/>
+    <path d="M446 91h42m15 0h20" stroke="#65B9C1" stroke-width="1.6"/>
+    <path d="M166 115c6-9 16-11 24-6 2-12 17-18 27-11 6 3 9 8 10 14 9-4 20 0 24 8h-96c2-4 6-5 11-5Z" fill="#FFF" stroke-width="1.6"/>
+    <path d="M252 164c12-8 23-7 31 3 7-8 16-11 28-6-13 0-21 6-28 14-9-9-17-13-31-11Z" fill="#FFF" stroke-width="1.8"/>
+    <path d="M562 154c9-8 18-8 26 1 5-7 14-10 22-7-11 1-17 7-21 14-9-7-16-10-27-8Z" fill="#FFF" stroke-width="1.6"/>
+    <path d="M331 89c5-3 10-2 14 2 4-4 9-5 15-4" stroke-width="1.7"/>
+    <path d="M93 224c6-4 12-3 17 2 5-5 10-6 16-4" stroke-width="1.6"/>
+
+    <!-- Distant swells. -->
+    <path d="M-30 331c57-37 104-46 148-33 42 12 64 22 102 13 38-10 61-42 103-40 40 3 59 29 98 25 49-5 72-36 111-29 41 8 69 44 118 39l18 214H-30Z" fill="#D7F2F7" stroke-width="2"/>
+    <path d="M52 315c26-9 47-9 70-2m127-8c21-10 35-18 57-18m253 5c16 8 31 14 51 15" stroke="#65B9C1" stroke-width="1.8"/>
+    <path d="M-20 369c53-34 96-35 145-18 39 13 70 11 105-7 39-21 70-19 108-5 41 16 66 18 106 2 49-20 71-39 112-31 33 6 56 26 96 23l20 187H-20Z" fill="url(#water)" stroke-width="2.2"/>
+    <path d="M247 345c28-15 50-13 72-5m77 20c34 1 56-10 87-22m87-11c16 5 25 10 39 12" stroke="#FFF" stroke-width="5"/>
+    <path d="M261 359c19-6 39-4 58 1m165-6c24-10 46-11 68-7" stroke="#65B9C1" stroke-width="1.8"/>
+
+    <!-- The little boat, drawn above the distant sea. -->
+    <g>
+      <path d="M390 263c31 6 61 10 91 8l49-10c-7 16-23 32-49 38-31 7-64-1-82-16-5-5-9-12-9-20Z" fill="#F3CA70" stroke-width="2.7"/>
+      <path d="M398 277c31 7 64 11 95 4l28-10" stroke-width="1.8"/>
+      <path d="M411 287c18 8 38 11 58 9" stroke="#C99138" stroke-width="2"/>
+      <path d="M461 111v159" stroke-width="3"/>
+      <path d="M462 116c12-5 24 4 35 1l-8 10 7 10c-12 4-23-5-34-2Z" fill="#F3CA70" stroke-width="1.8"/>
+      <path d="M454 143c-4 32-23 67-58 93 22-3 43-3 59 0Z" fill="url(#sail)" stroke-width="2.3"/>
+      <path d="M469 159c9 29 23 49 41 67-16 1-28 5-41 13Z" fill="#FFF" stroke-width="2.3"/>
+      <path d="M449 169c-6 22-15 39-28 52m57-38c4 11 9 21 16 31" stroke="#B0DDE3" stroke-width="1.6"/>
+      <path d="m398 244 110-6m-104 2 13 26m89-23-11 22" stroke-width="1.6"/>
+      <path d="M444 249h31v22h-31Z" fill="#D7F2F7" stroke-width="2"/>
+      <path d="M439 249h40l-5-7h-30Z" fill="#FFF" stroke-width="1.8"/>
+      <path d="M451 255h8v8h-8Z" fill="#65B9C1" stroke-width="1.5"/>
+      <path d="M466 256v12" stroke-width="1.4"/>
+      <path d="M408 301c15 5 28 6 40 4m15 4c19 0 35-5 46-12" stroke="#FFF" stroke-width="4"/>
+      <path d="M423 311c17 5 36 5 50 2" stroke="#65B9C1" stroke-width="1.7"/>
+    </g>
+
+    <!-- A curling wave provides a hand-drawn foreground. -->
+    <path d="M-22 419c27-4 45-17 57-42 19-40 27-78 63-98 37-21 88-15 112 12 17 19 15 47-2 61-15 12-35 7-40-6-3-9 0-16 7-22-18 5-27 20-27 37 1 26 24 45 53 53 48 13 82 0 120-8 38-8 73-6 108 11 33 16 64 19 102 9 38-9 73-35 111-20v114H-22Z" fill="url(#crest)" stroke-width="2.6"/>
+    <path d="M34 378c18-37 31-76 64-94 27-15 62-17 88-5 17 7 28 20 29 34 0 9-5 17-12 20-5 3-12 1-13-3-2-5 4-8 2-14-2-7-12-10-19-6-10 5-9 19-17 20-9 1-7-11-13-13-8-3-13 13-21 14-8 2-7-10-14-9-7 1-11 17-17 18-7 2-8-5-13-4-9 3-16 24-26 32-7 6-11 9-18 10Z" fill="#FFF" stroke-width="2"/>
+    <path d="M147 330c-14 13-18 29-14 47 6 25 30 43 62 53m-72-91c-15 24-15 50 2 72m-21-56c-11 19-14 38-7 56m67-53c1 14 10 24 25 30" stroke="#203B52" stroke-width="1.8"/>
+    <path d="M63 390c-8 17-18 26-34 34m87 3c14 11 29 17 49 21m43-17c22 3 39 1 59-4" stroke="#FFF" stroke-width="3.5"/>
+
+    <!-- Front ribbons turn the waves into a full-width base. -->
+    <path d="M-17 478c47-29 81-33 124-14 46 20 79 28 123 10 49-20 77-25 119-8 43 17 68 25 111 8 41-16 68-47 109-45 35 3 55 22 87 20v71H-17Z" fill="#65B9C1" stroke-width="2.4"/>
+    <path d="M-11 482c44-23 73-25 110-10 41 17 79 31 123 15 43-16 76-32 119-15 43 17 72 29 111 16 43-15 70-49 112-48 35 1 56 20 85 18" stroke="#FFF" stroke-width="7"/>
+    <path d="M8 499c30-13 57-14 82-6m67 9c25 8 47 6 67-1m37-8c21-8 40-10 61-4m58 16c20 7 42 5 61-2m67-17c20-15 41-23 63-22m22 6c14 4 25 9 40 12" stroke="#203B52" stroke-width="1.7"/>
+    <path d="M536 402c10-8 23-11 34-8m14 1 7 3M278 390c18-4 31-4 45-1m9 3 7 2" stroke="#FFF" stroke-width="3"/>
+    <path d="M349 439c17 5 30 7 45 5m-135 4c17-5 31-7 46-6" stroke="#203B52" stroke-width="1.5"/>
+    <g fill="#FFF" stroke="none">
+      <circle cx="66" cy="273" r="3"/><circle cx="80" cy="257" r="2"/>
+      <circle cx="230" cy="306" r="2.5"/><circle cx="236" cy="292" r="1.8"/>
+      <circle cx="565" cy="380" r="2.5"/><circle cx="580" cy="375" r="1.6"/>
+    </g>
+  </g>
+</svg>
