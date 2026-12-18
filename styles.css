@@ -23,7 +23,7 @@ button { font: inherit; cursor: pointer; }
 .skip-link:focus { top: 12px; }
 .site-header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); }
 .nav { display: flex; align-items: center; justify-content: space-between; min-height: 62px; gap: 24px; }
-.wordmark { display: flex; align-items: center; gap: 7px; color: var(--ink); font: 22px/1 var(--serif); }
+.wordmark { display: flex; flex-shrink: 0; align-items: center; gap: 7px; color: var(--ink); font: 22px/1 var(--serif); }
 .wordmark img { width: 27px; height: 27px; }
 .nav-links { display: flex; gap: 24px; font-size: 14px; }
 .nav-links a { color: var(--muted); }
@@ -163,6 +163,10 @@ p.education-location { margin-left: 0; }
   .contact-details { flex-wrap: wrap; gap: 5px 18px; }
   .footer-inner { flex-wrap: wrap; padding-block: 15px; gap: 5px 15px; }
   .footer-inner p:first-child { flex-basis: 100%; }
+}
+@media (max-width: 360px) {
+  .nav { gap: 10px; }
+  .nav-links { gap: 9px; font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
