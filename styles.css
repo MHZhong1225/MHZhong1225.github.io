@@ -65,9 +65,10 @@ h2 { color: var(--ink); font: 25px/1.3 var(--serif); letter-spacing: -.02em; mar
 .pub-authors { margin: 9px 0 6px; color: var(--muted); font-size: 14px; line-height: 1.65; }
 .pub-authors strong { color: var(--ink); font-weight: 650; }
 .pub-venue { margin: 0; color: #456677; font-size: 14px; line-height: 1.6; }
-.pub-highlights { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 10px; margin: 8px 0 0; }
-.pub-distinction { padding: 2px 7px; border-radius: 3px; background: #eaf4ed; color: #3c6951; font-size: 12px; font-weight: 600; line-height: 1.6; }
-.pub-citations { color: #527160; font-size: 13px; }
+.pub-highlights { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 8px 0 0; padding: 3px 8px; border: 1px solid #eadbb6; border-radius: 4px; background: #fff7e3; color: #795d28; }
+.pub-distinction { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; line-height: 1.6; }
+.pub-trophy { flex: none; color: #a17a25; }
+.pub-citations { color: inherit; font-size: 12px; line-height: 1.6; font-variant-numeric: tabular-nums; }
 .pub-figure { position: relative; width: 100%; margin: 10px 0; padding: 0; border: 1px solid var(--line); border-radius: 3px; background: #fff; box-shadow: 0 2px 7px rgba(32,59,82,.06); }
 .pub-figure-heading { position: absolute; top: -20px; left: -1px; margin: 0; }
 .pub-figure-badge { display: block; padding: 2px 6px; border-radius: 2px 2px 0 0; background: #e5f0f5; color: #4b6b7e; font-size: 12px; font-weight: 600; line-height: 1.35; }
