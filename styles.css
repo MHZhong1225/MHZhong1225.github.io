@@ -47,11 +47,10 @@ h2 { color: var(--ink); font: 25px/1.3 var(--serif); letter-spacing: -.02em; mar
 .news-section { padding-top: 27px; }
 .news-section h2 { font-size: 23px; margin-bottom: 10px; }
 .news-list { padding: 0; margin: 0; list-style: none; }
-.news-list li { display: grid; grid-template-columns: 115px 1fr; align-items: baseline; gap: 17px; padding: 7px 0; }
+.news-list li { display: grid; grid-template-columns: auto minmax(0,1fr); align-items: baseline; gap: 10px; padding: 7px 0; }
 .news-list p { margin: 0; font-size: 15px; line-height: 1.6; }
 .news-list a { font-weight: 600; }
-.news-venue { display: inline-block; justify-self: start; padding: 1px 7px; border-radius: 3px; color: var(--ink); background: #e6f0f4; font-size: 13px; font-weight: 650; white-space: nowrap; }
-.news-venue-neurips { color: #72501a; background: #fff0c4; }
+.news-badge { display: inline-block; padding: 0 6px; border-radius: 3px; color: #72501a; background: #fff0c4; font-size: 12px; font-weight: 650; white-space: nowrap; }
 .publications-section { background: #fff; }
 .publication-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-block: 4px 9px; }
 .publication-toolbar p { margin: 0; color: var(--muted); font-size: 12px; }
@@ -124,7 +123,6 @@ p.education-location { margin-left: 0; }
   .section-heading { align-items: baseline; }
   .section-heading > .text-link { font-size: 13px; }
   .news-section { padding-top: 22px; }
-  .news-list li { grid-template-columns: 105px minmax(0,1fr); gap: 12px; }
   .publication { grid-template-columns: 120px minmax(0,1fr); gap: 20px; padding-block: 17px; }
   .pub-thumbnail { width: 120px; }
   .pub-title { font-size: 16px; }
@@ -149,8 +147,7 @@ p.education-location { margin-left: 0; }
   .ocean { display: block; width: 175px; height: 130px; object-fit: contain; margin: -1px 0 0 auto; }
   .section-heading { display: block; }
   .section-heading > .text-link { display: inline-block; margin-top: 9px; }
-  .news-list li { display: block; padding-block: 9px; }
-  .news-venue { margin-bottom: 5px; }
+  .news-list li { padding-block: 9px; }
   .news-list p { font-size: 15px; }
   .publication { grid-template-columns: 90px minmax(0,1fr); gap: 16px; align-items: start; }
   .pub-thumbnail { width: 90px; margin-top: 4px; }
