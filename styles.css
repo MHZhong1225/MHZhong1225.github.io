@@ -24,7 +24,7 @@ button { font: inherit; cursor: pointer; }
 .site-header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); }
 .nav { display: flex; align-items: center; justify-content: space-between; min-height: 62px; gap: 24px; }
 .wordmark { display: flex; flex-shrink: 0; align-items: center; gap: 7px; color: var(--ink); font: 22px/1 var(--serif); }
-.wordmark img { width: 27px; height: 27px; }
+.wordmark img { width: 28px; height: 32px; object-fit: cover; }
 .nav-links { display: flex; gap: 24px; font-size: 14px; }
 .nav-links a { color: var(--muted); }
 .hero { position: relative; overflow: hidden; background: linear-gradient(110deg, #f4fafb, #e7f3f6); }
@@ -116,7 +116,7 @@ p.education-location { margin-left: 0; }
   .wrap { width: calc(100% - 36px); }
   .nav { min-height: 56px; gap: 15px; }
   .wordmark { font-size: 20px; gap: 4px; }
-  .wordmark img { width: 24px; height: 24px; }
+  .wordmark img { width: 24px; height: 30px; }
   .nav-links { gap: 16px; font-size: 14px; }
   .nav-links a[href='#education'], .nav-links a[href='#contact'] { display: none; }
   .hero-inner { grid-template-columns: minmax(0,1fr) 165px; gap: 20px; padding-block: 30px 36px; }
