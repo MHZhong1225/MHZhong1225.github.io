@@ -68,7 +68,11 @@ h1 svg{position:absolute;bottom:-.105em;left:1.5%;width:101%;height:.2em;z-index
 .news ul{display:grid;gap:1rem;padding-block:.4rem}
 .news li{display:grid;grid-template-columns:5.55rem 1fr;align-items:baseline;gap:1.18rem;line-height:1.45;position:relative}
 .news time{font-size:.96rem;color:#486477}
-.news p{position:relative;padding-left:1.68rem}
+.news p{position:relative;padding-left:1.68rem;text-wrap:pretty}
+.news-badge{display:inline-block;padding:0 6px;border-radius:3px;color:#72501a;background:#fff0c4;font-size:.75rem;font-weight:700;line-height:1.6;white-space:nowrap;vertical-align:.06rem}
+.news .celebrate{display:inline-block;margin-right:.15rem}
+.news p a{color:var(--ink);white-space:nowrap}
+.news p a:hover{color:var(--teal)}
 .news p::before,.news li:first-child p::after{content:"";position:absolute;left:0;top:.7em;border-radius:100px;width:8px;height:8px;background:#298a94;transform:translateY(-50%)}
 .news li:first-child p::after{width:1px;height:calc(100% + .53rem);top:calc(.7em + 4px);background:#a7cdd2;left:3.5px;transform:none}
 .sea{width:98%;justify-self:end}
